@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather App</h1>
+        
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name (e.g., London, New York)" />
+            <button onclick="getWeather()">Get Weather</button>
+        </div>
+        
+        <div id="loading" class="loading hidden">Loading...</div>
+        <div id="error" class="error hidden"></div>
+        
+        <div id="weatherResult" class="weather-result hidden">
+            <div class="location">
+                <h2 id="cityName"></h2>
+                <p id="country"></p>
+                <p id="localTime"></p>
+            </div>
+            
+            <div class="weather-main">
+                <img id="weatherIcon" src="" alt="Weather icon" />
+                <div class="temperature">
+                    <span id="temp"></span>°C
+                </div>
+                <p id="weatherDescription"></p>
+            </div>
+            
+            <div class="weather-details">
+                <div class="detail">
+                    <span class="label">Feels Like</span>
+                    <span id="feelsLike"></span>°C
+                </div>
+                <div class="detail">
+                    <span class="label">Humidity</span>
+                    <span id="humidity"></span>%
+                </div>
+                <div class="detail">
+                    <span class="label">Wind Speed</span>
+                    <span id="windSpeed"></span> km/h
+                </div>
+                <div class="detail">
+                    <span class="label">Pressure</span>
+                    <span id="pressure"></span> mb
+                </div>
+                <div class="detail">
+                    <span class="label">Visibility</span>
+                    <span id="visibility"></span> km
+                </div>
+                <div class="detail">
+                    <span class="label">UV Index</span>
+                    <span id="uvIndex"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
