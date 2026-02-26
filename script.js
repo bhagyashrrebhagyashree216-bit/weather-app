@@ -1,6 +1,5 @@
 // Weatherstack API Configuration
-const API_KEY = 'a7dc47543a155558d82e65459b3afa51';
-const API_URL = 'http://api.weatherstack.com/current';
+const API_URL = '/api/weather';
 
 // Get weather data for a city
 async function getWeather() {
@@ -17,7 +16,7 @@ async function getWeather() {
     hideWeatherResult();
     
     try {
-        const response = await fetch(`${API_URL}?access_key=${API_KEY}&query=${encodeURIComponent(city)}`);
+        const response = await fetch(`${API_URL}?city=${encodeURIComponent(city)}`);
         const data = await response.json();
         
         if (data.error) {
